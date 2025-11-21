@@ -1,0 +1,16 @@
+students db applications - manage students enrollment and balance
+
+ask user number of students to add in database
+prompt user to enter name and year of study for each students
+students have 5 digit unique id ,with first number as year of study
+students can enroll in following courses
+  ICT
+  CHEMISTRY
+  MECHANIC
+  BI_COM
+  MATHEMATICS
+  COMPUTER SCIENCE
+ each course costs ksh 50,000
+ student should be able to view balance and  pay tuition
+ show students status, display their name, id, courses enrolled ,balance, year of study
+
